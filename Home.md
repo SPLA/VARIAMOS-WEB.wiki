@@ -11,8 +11,7 @@
 * Create and test VariaMos services: [here](https://docs.google.com/document/d/13zgzJ6HZtD8FLkFRZ4dEoDnzDtHqmLx3BPNLbQ-x2Dw/edit?usp=sharing)
 
 ## VariaMos documentation:
-* VariaMos web architecture: [here]
-(https://drive.google.com/open?id=1Lr7xuRha6zy3xKk4xEGiUKxBUvRPVnUKaG2kzCRahNE)
+* VariaMos web architecture: [here](https://drive.google.com/open?id=1Lr7xuRha6zy3xKk4xEGiUKxBUvRPVnUKaG2kzCRahNE)
 
 ## VariaMos custom-made elements:
 * Create a new VariaMos model: [here](https://docs.google.com/document/d/1VYeLR7BRtd8FT2AArrNJWFWNZYFkCIkPBkgwB0x464k/edit?usp=sharing)
