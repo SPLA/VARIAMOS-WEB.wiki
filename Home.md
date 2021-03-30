@@ -3,7 +3,7 @@
 
 ## VariaMos web GitHub repositories:
 * VariaMos web (Front-End): https://github.com/SPLA/VARIAMOS-WEB/
-* VariaMos services (Back-End): https://github.com/SPLA/VARIAMOS-SERVICE
+* VariaMos services (Back-End): https://github.com/SPLA/VARIAMOS-SERVICES/
 
 ## VariaMos web Installation:
 * VariaMos web (Front-End) local installation: [here](https://docs.google.com/document/d/1gU18SYM6A7M61e54O7L6jpvQpdQAhTZahMaPlWxrejk/edit?usp=sharing)
