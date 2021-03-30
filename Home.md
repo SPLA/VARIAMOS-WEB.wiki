@@ -1,5 +1,5 @@
 ## VariaMos web:
-* VariaMos web demo site: https://variamos.com/variamosweb/
+* VariaMos web demo site: [https://variamos.com/variamosweb/](http://variamos-web.eastus.azurecontainer.io/#/)
 
 ## VariaMos web GitHub repositories:
 * VariaMos web (Front-End): https://github.com/SPLA/VARIAMOS-WEB/
